@@ -45,6 +45,14 @@ I build complete products on my own: the data model, the APIs, the web, mobile a
 
 ## Selected projects
 
+**Plateia** · [Live demo](https://plateia-live.vercel.app) · [Code](https://github.com/marceloaugusto95/plateia)<br>
+A ticket office with a live seat map, where the database guarantees that no seat is sold twice. In 29 production runs with 300 simulated buyers, the usual code sold 4 to 20 seats twice each time, and this one sold none. *Live.*<br>
+`Next.js` `TypeScript` `Neon Postgres` `Server-Sent Events` `Playwright`
+
+**Confere** · [Live demo](https://confere-live.vercel.app) · [Code](https://github.com/marceloaugusto95/confere)<br>
+A bank reconciliation tool that explains every match and measures its own mistakes: it settles 96.8% of the entries, with 4 wrong matches across 150 sample statements. Postgres itself enforces roles and two-person approval. *Live.*<br>
+`Next.js` `TypeScript` `Neon Postgres` `Row-Level Security` `Vitest`
+
 **Barbearia Tech** · [Live demo](https://barbeariatech.vercel.app) · [Code](https://github.com/marceloaugusto95/barbearia-whitelabel)<br>
 A white-label booking website for barbershops. One brand file sets the name, colors, services and team, so a new shop is a configuration change instead of a new build. *Prototype.*<br>
 `Next.js` `React` `TypeScript` `Neon Postgres`
