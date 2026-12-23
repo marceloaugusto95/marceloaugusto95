@@ -17,7 +17,7 @@ I build complete products on my own: the data model, the APIs, the web, mobile a
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0B1120?style=flat-square&logo=tailwindcss&logoColor=06B6D4)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
-| | |
+| Area | Tools |
 | --- | --- |
 | **Languages** | TypeScript, JavaScript, SQL, Kotlin, Python |
 | **Frontend & apps** | React, Next.js, Tailwind CSS, Vite, Astro, Android (Kotlin), Capacitor, NW.js |
