@@ -23,7 +23,7 @@ I build complete products on my own: the data model, the APIs, the web, mobile a
 | **Frontend & apps** | React, Next.js, Tailwind CSS, Vite, Astro, React Native, Expo, Android (Kotlin), Capacitor, NW.js |
 | **Backend & data** | Node.js, Fastify, PostgreSQL, Supabase, Redis, Zod |
 | **Infrastructure** | Docker, Linux, Nginx, AWS, Cloudflare, GitHub Actions, Vercel |
-| **Integrations & security** | REST APIs, Webhooks, WhatsApp Cloud API, n8n, Stripe, Pix payments, Auth0, JWT, Row-Level Security |
+| **Integrations & security** | Chatbot platforms, Mobile Device Management (MDM), REST APIs, Webhooks, WhatsApp Cloud API, n8n, Stripe, Pix payments, Auth0, JWT, Row-Level Security |
 | **How I work** | Systems Design, Spec-Driven Development with Claude Code, Automated Testing, Documentation |
 
 ## Experience
